@@ -22,7 +22,7 @@ python collecte_education.py
 Pour une base déjà créée, lance une seule fois :
 
 ```bat
-python noms_organismes.py
+python creer_noms_organismes.py
 ```
 
 Ce script crée :
